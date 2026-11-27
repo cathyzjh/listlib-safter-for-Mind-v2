@@ -1,0 +1,579 @@
+[
+  {
+    "opcode": "createNumList",
+    "kind": "command",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "lst"
+      }
+    }
+  },
+  {
+    "opcode": "initNumList",
+    "kind": "command",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "lst"
+      },
+      "DATA": {
+        "type": "string",
+        "default": "1,2,3,4"
+      },
+      "SEP": {
+        "type": "string",
+        "default": ","
+      }
+    }
+  },
+  {
+    "opcode": "addNum",
+    "kind": "command",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "lst"
+      },
+      "VAL": {
+        "type": "number",
+        "default": 0
+      }
+    }
+  },
+  {
+    "opcode": "insertNum",
+    "kind": "command",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "lst"
+      },
+      "IDX": {
+        "type": "number",
+        "default": 0
+      },
+      "VAL": {
+        "type": "number",
+        "default": 0
+      }
+    }
+  },
+  {
+    "opcode": "setNum",
+    "kind": "command",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "lst"
+      },
+      "IDX": {
+        "type": "number",
+        "default": 0
+      },
+      "VAL": {
+        "type": "number",
+        "default": 0
+      }
+    }
+  },
+  {
+    "opcode": "getNum",
+    "kind": "reporter",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "lst"
+      },
+      "IDX": {
+        "type": "number",
+        "default": 0
+      }
+    },
+    "output": "FLOAT"
+  },
+  {
+    "opcode": "removeValueNum",
+    "kind": "command",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "lst"
+      },
+      "VAL": {
+        "type": "number",
+        "default": 0
+      }
+    }
+  },
+  {
+    "opcode": "containsNum",
+    "kind": "boolean",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "lst"
+      },
+      "VAL": {
+        "type": "number",
+        "default": 0
+      }
+    },
+    "output": "BOOL"
+  },
+  {
+    "opcode": "indexOfNum",
+    "kind": "reporter",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "lst"
+      },
+      "VAL": {
+        "type": "number",
+        "default": 0
+      }
+    },
+    "output": "INT32_T"
+  },
+  {
+    "opcode": "statNum",
+    "kind": "reporter",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "lst"
+      },
+      "ST": {
+        "type": "dropdown",
+        "default": "sum"
+      }
+    },
+    "output": "FLOAT"
+  },
+  {
+    "opcode": "sortNum",
+    "kind": "command",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "lst"
+      }
+    }
+  },
+  {
+    "opcode": "dumpNum",
+    "kind": "reporter",
+    "arguments": {
+      "SEP": {
+        "type": "string",
+        "default": ","
+      },
+      "NAME": {
+        "type": "string",
+        "default": "lst"
+      }
+    },
+    "output": "STRING"
+  },
+  {
+    "opcode": "sliceNum",
+    "kind": "command",
+    "arguments": {
+      "SRC": {
+        "type": "string",
+        "default": "lst"
+      },
+      "A": {
+        "type": "number",
+        "default": 0
+      },
+      "B": {
+        "type": "number",
+        "default": -1
+      },
+      "DST": {
+        "type": "string",
+        "default": "lst2"
+      }
+    }
+  },
+  {
+    "opcode": "createStrList",
+    "kind": "command",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "words"
+      }
+    }
+  },
+  {
+    "opcode": "initStrList",
+    "kind": "command",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "words"
+      },
+      "DATA": {
+        "type": "string",
+        "default": "红,绿,蓝"
+      },
+      "SEP": {
+        "type": "string",
+        "default": ","
+      }
+    }
+  },
+  {
+    "opcode": "addStr",
+    "kind": "command",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "words"
+      },
+      "VAL": {
+        "type": "string",
+        "default": "hello"
+      }
+    }
+  },
+  {
+    "opcode": "insertStr",
+    "kind": "command",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "words"
+      },
+      "IDX": {
+        "type": "number",
+        "default": 0
+      },
+      "VAL": {
+        "type": "string",
+        "default": "hello"
+      }
+    }
+  },
+  {
+    "opcode": "setStr",
+    "kind": "command",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "words"
+      },
+      "IDX": {
+        "type": "number",
+        "default": 0
+      },
+      "VAL": {
+        "type": "string",
+        "default": "hello"
+      }
+    }
+  },
+  {
+    "opcode": "getStr",
+    "kind": "reporter",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "words"
+      },
+      "IDX": {
+        "type": "number",
+        "default": 0
+      }
+    },
+    "output": "STRING"
+  },
+  {
+    "opcode": "containsStr",
+    "kind": "boolean",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "words"
+      },
+      "VAL": {
+        "type": "string",
+        "default": "hello"
+      }
+    },
+    "output": "BOOL"
+  },
+  {
+    "opcode": "indexOfStr",
+    "kind": "reporter",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "words"
+      },
+      "VAL": {
+        "type": "string",
+        "default": "hello"
+      }
+    },
+    "output": "INT32_T"
+  },
+  {
+    "opcode": "joinStr",
+    "kind": "reporter",
+    "arguments": {
+      "SEP": {
+        "type": "string",
+        "default": ","
+      },
+      "NAME": {
+        "type": "string",
+        "default": "words"
+      }
+    },
+    "output": "STRING"
+  },
+  {
+    "opcode": "sliceStr",
+    "kind": "command",
+    "arguments": {
+      "SRC": {
+        "type": "string",
+        "default": "words"
+      },
+      "A": {
+        "type": "number",
+        "default": 0
+      },
+      "B": {
+        "type": "number",
+        "default": -1
+      },
+      "DST": {
+        "type": "string",
+        "default": "words2"
+      }
+    }
+  },
+  {
+    "opcode": "listSize",
+    "kind": "reporter",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "lst"
+      }
+    },
+    "output": "INT32_T"
+  },
+  {
+    "opcode": "removeAt",
+    "kind": "command",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "lst"
+      },
+      "IDX": {
+        "type": "number",
+        "default": 0
+      }
+    }
+  },
+  {
+    "opcode": "popBack",
+    "kind": "command",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "lst"
+      }
+    }
+  },
+  {
+    "opcode": "listClear",
+    "kind": "command",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "lst"
+      }
+    }
+  },
+  {
+    "opcode": "copyList",
+    "kind": "command",
+    "arguments": {
+      "SRC": {
+        "type": "string",
+        "default": "lst"
+      },
+      "DST": {
+        "type": "string",
+        "default": "lst2"
+      }
+    }
+  },
+  {
+    "opcode": "dictCreate",
+    "kind": "command",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "d"
+      }
+    }
+  },
+  {
+    "opcode": "initDict",
+    "kind": "command",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "d"
+      },
+      "DATA": {
+        "type": "string",
+        "default": "temp:25,hum:60"
+      }
+    }
+  },
+  {
+    "opcode": "dictSet",
+    "kind": "command",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "d"
+      },
+      "KEY": {
+        "type": "string",
+        "default": "temp"
+      },
+      "VAL": {
+        "type": "number",
+        "default": 0
+      }
+    }
+  },
+  {
+    "opcode": "dictGet",
+    "kind": "reporter",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "d"
+      },
+      "KEY": {
+        "type": "string",
+        "default": "temp"
+      }
+    },
+    "output": "FLOAT"
+  },
+  {
+    "opcode": "dictHas",
+    "kind": "boolean",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "d"
+      },
+      "KEY": {
+        "type": "string",
+        "default": "temp"
+      }
+    },
+    "output": "BOOL"
+  },
+  {
+    "opcode": "dictRemove",
+    "kind": "command",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "d"
+      },
+      "KEY": {
+        "type": "string",
+        "default": "temp"
+      }
+    }
+  },
+  {
+    "opcode": "dictSize",
+    "kind": "reporter",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "d"
+      }
+    },
+    "output": "INT32_T"
+  },
+  {
+    "opcode": "dictKeys",
+    "kind": "reporter",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "d"
+      },
+      "SEP": {
+        "type": "string",
+        "default": ","
+      }
+    },
+    "output": "STRING"
+  },
+  {
+    "opcode": "dictClear",
+    "kind": "command",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "d"
+      }
+    }
+  },
+  {
+    "opcode": "destroyList",
+    "kind": "command",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "lst"
+      }
+    }
+  },
+  {
+    "opcode": "destroyDict",
+    "kind": "command",
+    "arguments": {
+      "NAME": {
+        "type": "string",
+        "default": "d"
+      }
+    }
+  },
+  {
+    "opcode": "lastError",
+    "kind": "reporter",
+    "arguments": {},
+    "output": "INT32_T"
+  },
+  {
+    "opcode": "lastErrorText",
+    "kind": "reporter",
+    "arguments": {},
+    "output": "STRING"
+  },
+  {
+    "opcode": "resetError",
+    "kind": "command",
+    "arguments": {}
+  }
+]

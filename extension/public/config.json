@@ -1,0 +1,28 @@
+{
+  "id": "listlibSafter",
+  "author": "cathyzjh",
+  "version": "2.0.0",
+  "name": {
+    "zh-cn": "高级数据类型（列表/字典·安全版）",
+    "en": "Advanced Types (Safer List / Dict)"
+  },
+  "description": {
+    "zh-cn": "有容量限制和错误查询的数字列表、文本列表及字典；移植自 V1 安全版。",
+    "en": "Bounded numeric lists, text lists and dictionaries with error reporting. Ported from the safer V1 library."
+  },
+  "cover": "cover.png",
+  "isDevice": false,
+  "mode": "upload",
+  "main": "main.js",
+  "supportDevices": {
+    "dev-DFRobot-unihikerK10": "^0.0.7",
+    "dev-DFRobot-Esp32": "^0.0.2"
+  },
+  "supportArch": [],
+  "libraryConfig": [],
+  "sku": "",
+  "compatibilityId": "cathyzjh-listlib_safter-thirdex",
+  "meta": {
+    "runtimeVersion": "0.0.2"
+  }
+}
